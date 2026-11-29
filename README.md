@@ -1,5 +1,8 @@
 # NGINX.Stream / Proxy Protocol v2
 
+***NOTE:*** This repository is not maintained anymore, please use [Nginx's streams proxy protocol v2](https://nginx.org/en/docs/stream/ngx_stream_proxy_module.html#proxy_protocol).
+This patch was a base for it.
+
 The patch for NGINX.Streams which brings support of proxy protocol v2.
 For getting information about configuration please see `Configuration`.
 
